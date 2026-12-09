@@ -25,8 +25,6 @@ Takt saves on your device the settings, preferences and app data that are requir
 
 Takt also writes diagnostic logs using Apple's system logging. These logs stay on your device and are not sent to us.
 
-Takt does not use your microphone, camera, location, contacts or photos.
-
 ## Analytics (optional)
 
 When you first open Takt, you are asked whether to share anonymous usage analytics. If you allow it, Takt sends the following to help us understand how the app is used and improve it:
