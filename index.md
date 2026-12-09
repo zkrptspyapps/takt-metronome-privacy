@@ -17,7 +17,7 @@ Takt is a metronome app for iPhone, iPad and Mac. This policy explains what data
 
 ## Who is responsible
 
-Takt is developed and published by an independent developer ("we", "us"). We are responsible for the data described in this policy. You can reach us at [zkrptspy.apps@gmail.com](mailto:zkrptspy.apps@gmail.com).
+Takt is developed and published by Oleksii Muraviov, an independent developer ("we", "us"). We are responsible for the data described in this policy. You can reach us at [zkrptspy.apps@gmail.com](mailto:zkrptspy.apps@gmail.com).
 
 ## Data stored only on your device
 
