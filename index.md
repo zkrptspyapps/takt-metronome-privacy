@@ -29,7 +29,7 @@ Legal basis: consent (Art. 6(1)(a) GDPR). Consent can be withdrawn at any time i
 
 ## Recipients and transfers
 
-Data is processed on our behalf by Google (Google Analytics for Firebase, Firebase Crashlytics) under the [Firebase Data Processing and Security Terms](https://firebase.google.com/terms/data-processing-terms). See [Privacy and Security in Firebase](https://firebase.google.com/support/privacy). Data may be transferred to the United States under the EU–U.S. Data Privacy Framework (including its UK and Swiss extensions) or, where it does not apply, Standard Contractual Clauses.
+Data is processed on our behalf by Google (Google Analytics for Firebase, Firebase Crashlytics) under the [Google Ads Data Processing Terms](https://business.safety.google/adsprocessorterms/) (Analytics) and the [Firebase Data Processing and Security Terms](https://firebase.google.com/terms/data-processing-terms) (Crashlytics). See [Privacy and Security in Firebase](https://firebase.google.com/support/privacy). Data may be transferred to the United States under the EU–U.S. Data Privacy Framework (including its UK and Swiss extensions) or, where it does not apply, Standard Contractual Clauses.
 
 We do not sell or share personal information, as defined by the CCPA, or disclose it to any other party.
 
