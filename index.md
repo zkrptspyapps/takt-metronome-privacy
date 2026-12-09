@@ -21,7 +21,7 @@ Takt is developed and published by an independent developer ("we", "us"). We are
 
 ## Data stored only on your device
 
-Takt saves your settings, preferences and app data on your device so the app works the way you left it. This data is never sent to us or to anyone else, and it is removed when you delete the app.
+Takt saves on your device the settings, preferences and app data that are required for the app to function. This data is never sent anywhere and is removed when you delete the app.
 
 Takt also writes diagnostic logs using Apple's system logging. These logs stay on your device and are not sent to us.
 
