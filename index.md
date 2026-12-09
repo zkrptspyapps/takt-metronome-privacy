@@ -47,4 +47,4 @@ Takt is not directed to children and does not knowingly collect personal data fr
 
 ## Changes
 
-Changes are published on this page with a new date. If the data collected, its purposes or its recipients change, Takt asks for consent again.
+Changes are published on this page with a new date. If the data collected or its purposes change, Takt asks for consent again.
