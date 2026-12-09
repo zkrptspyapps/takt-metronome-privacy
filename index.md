@@ -21,14 +21,7 @@ Takt is developed and published by an independent developer ("we", "us"). We are
 
 ## Data stored only on your device
 
-Takt saves the following on your device so the app works the way you left it:
-
-- Your settings (for example, keeping the screen on, remembering the last setup, window options on Mac).
-- Your last metronome setup (tempo, beats, accents, time signature and subdivision), if "remember last setup" is on.
-- Your most recently used tempo progressions.
-- Your answers to the analytics and crash report questions, with the date you gave them.
-
-This data stays on your device. It is not sent to us or to anyone else. It is removed when you delete the app.
+Takt saves your settings, preferences and app data on your device so the app works the way you left it. This data is never sent to us or to anyone else, and it is removed when you delete the app.
 
 Takt also writes diagnostic logs using Apple's system logging. These logs stay on your device and are not sent to us.
 
