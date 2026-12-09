@@ -1,2 +1,7 @@
-theme: jekyll-theme-minimal
 title: Takt Privacy Policy
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
