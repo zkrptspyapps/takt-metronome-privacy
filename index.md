@@ -6,108 +6,45 @@ title: Takt Privacy Policy
 
 _Last updated: December 9, 2026_
 
-Takt is a metronome app for iPhone, iPad and Mac. This policy explains what data Takt handles, why, who it is shared with, and the choices you have.
+This policy applies to the Takt app for iOS, iPadOS and macOS.
 
-## Summary
+## Controller
 
-- Takt has no accounts and never asks for your name, email address or any other personal details.
-- Takt does not track you across apps or websites, does not use the advertising identifier (IDFA) and does not show ads.
-- Analytics and crash reports are **off unless you allow them**. You can change your choice at any time in Takt's Settings.
-- We do not sell or share your data for advertising.
+Oleksii Muraviov ("we", "us"), [zkrptspy.apps@gmail.com](mailto:zkrptspy.apps@gmail.com).
 
-## Who is responsible
+## Data stored on the device
 
-Takt is developed and published by Oleksii Muraviov, an independent developer ("we", "us"). We are responsible for the data described in this policy. You can reach us at [zkrptspy.apps@gmail.com](mailto:zkrptspy.apps@gmail.com).
+Takt stores on the device the settings, preferences and app data required for the app to function, and diagnostic logs. This data is not transmitted and is deleted when the app is deleted.
 
-## Data stored only on your device
+## Data collected with consent
 
-Takt saves on your device the settings, preferences and app data that are required for the app to function. This data is never sent anywhere and is removed when you delete the app.
+Takt has no accounts and does not collect names, email addresses, the advertising identifier (IDFA) or other directly identifying data. The following is collected only if you opt in, separately for each category:
 
-Takt also writes diagnostic logs using Apple's system logging. These logs stay on your device and are not sent to us.
+- **Analytics:** app usage events and the metronome settings in use, a random app instance identifier, device model, OS and app version, language, and approximate country derived from the IP address. Purpose: understanding usage and improving the app.
+- **Crash reports:** crash and error details, device model, OS and app version, device state (memory, disk space, orientation) and a random installation identifier. Purpose: diagnosing and fixing errors.
 
-## Analytics (optional)
+This data is not linked to your identity and is not used for tracking, advertising or automated decision-making. Opting in is optional and not required to use the app.
 
-When you first open Takt, you are asked whether to share anonymous usage analytics. If you allow it, Takt sends the following to help us understand how the app is used and improve it:
+Legal basis: consent (Art. 6(1)(a) GDPR). Consent can be withdrawn at any time in Takt's Settings; this does not affect processing before withdrawal. On withdrawal, collection stops, stored analytics data on the device is reset and unsent crash reports are deleted.
 
-**Events sent by Takt**
+## Recipients and transfers
 
-- The metronome starting, stopping, or being interrupted by the system (for example, by a phone call or an audio device change).
-- When the metronome starts: the tempo (BPM), number of beats, time signature and subdivision.
-- When a tempo progression starts: its start tempo, end tempo, step size and bars per step. When a progression completes.
+Data is processed on our behalf by Google (Google Analytics for Firebase, Firebase Crashlytics) under the [Firebase Data Processing and Security Terms](https://firebase.google.com/terms/data-processing-terms). See [Privacy and Security in Firebase](https://firebase.google.com/support/privacy). Data may be transferred to the United States under the EU–U.S. Data Privacy Framework and Standard Contractual Clauses.
 
-**Information collected automatically by the analytics provider**
+We do not sell or share personal information, as defined by the CCPA, or disclose it to any other party.
 
-- A random app instance identifier, created by the analytics software, that is not linked to you or your Apple Account.
-- App opens, sessions and how long the app is used.
-- Device model, operating system version, app version, language and screen size.
-- Approximate country or region, derived from your IP address. The IP address itself is not stored by the provider for analytics.
+## Retention
 
-Analytics data is not linked to your identity and is not used for advertising. Takt always denies consent for advertising storage, ad user data and ad personalization.
+Analytics data: 14 months. Crash reports: 90 days. Data is deleted automatically afterwards.
 
-If you do not allow analytics, Takt does not send any analytics data. If you turn analytics off later, collection stops and the analytics data stored on your device, including the app instance identifier, is reset.
+## Your rights
 
-## Crash reports (optional)
-
-You are also asked whether to share crash reports. If you allow it, when Takt crashes or hits certain errors (for example, the audio engine failing to start), a report is sent so we can fix the problem. A crash report contains:
-
-- Technical details about the crash or error (stack trace, error description).
-- Device model, operating system version, app version, free memory and disk space, and device orientation.
-- A random installation identifier, created by the crash reporting software, that is not linked to you.
-
-Crash reports do not include your settings, your metronome setups or any personal information.
-
-If you do not allow crash reports, nothing is sent. If you turn crash reports off later, collection stops and any reports not yet sent are deleted from your device.
-
-## Why we use this data and our legal basis
-
-We use analytics and crash reports only to understand how Takt is used, find and fix bugs, and decide what to improve. We do not use them to identify you, profile you or show you ads.
-
-For users in the European Economic Area, the United Kingdom and Switzerland, the legal basis for analytics and crash reports is your **consent** (Article 6(1)(a) GDPR). You can withdraw your consent at any time in Settings. Withdrawing consent does not affect data processed before you withdrew it.
-
-## Third-party services
-
-When you allow them, analytics and crash reports are processed for us by Google, using:
-
-- **Google Analytics for Firebase** (analytics)
-- **Firebase Crashlytics** (crash reports)
-
-Google processes this data on our behalf as a service provider and data processor, under the [Firebase Data Processing and Security Terms](https://firebase.google.com/terms/data-processing-terms). Google's handling of this data is described in [Privacy and Security in Firebase](https://firebase.google.com/support/privacy) and the [Google Privacy Policy](https://policies.google.com/privacy).
-
-We do not share your data with anyone else. We do not sell your data, and we do not "share" it for cross-context behavioral advertising as defined by California law.
-
-## International transfers
-
-Google may process data on servers in the United States and other countries. Where data from the European Economic Area, the United Kingdom or Switzerland is transferred to other countries, Google relies on the EU–U.S. Data Privacy Framework (and its UK and Swiss extensions) and on Standard Contractual Clauses to protect it.
-
-## How long data is kept
-
-- **Analytics:** event data is kept for up to 14 months and then deleted automatically.
-- **Crash reports:** kept for up to 90 days and then deleted automatically.
-- **Data on your device:** kept until you change it, turn the related setting off, or delete the app.
-
-## Your rights and choices
-
-- **Change your choice at any time:** open Takt's Settings and turn analytics or crash reports on or off.
-- **Delete data on your device:** delete the app. Turning analytics off also resets the analytics data on your device, and turning crash reports off deletes unsent reports.
-- **Access, correction, deletion and other requests:** depending on where you live (for example, under the GDPR, UK GDPR or California privacy laws), you may have the right to access, correct, delete, restrict or object to the processing of your data, and to data portability. Contact us at [zkrptspy.apps@gmail.com](mailto:zkrptspy.apps@gmail.com). Because Takt does not collect your name, email or any account information, we usually cannot link analytics or crash data to you. We will explain what we can do in your case. We will not treat you differently for exercising your rights.
-- **Complaints:** if you are in the EEA, UK or Switzerland, you have the right to lodge a complaint with your local data protection authority.
-
-## Data from Apple
-
-If you have chosen to share analytics with app developers in your device's settings, Apple may provide us with crash logs and aggregated usage statistics through App Store Connect. This is controlled by Apple and covered by [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). You can change it in your device's settings under Privacy & Security → Analytics & Improvements.
-
-## Security
-
-Data sent to Google is encrypted in transit. We limit access to analytics and crash data to what is needed to maintain and improve Takt.
+You have the right to access, rectify, erase, restrict and object to processing of your data, to data portability, and to withdraw consent. To exercise these rights, contact us at the address above. As the data is not linked to your identity, we may be unable to locate it. You will not be discriminated against for exercising your rights. You have the right to lodge a complaint with a data protection supervisory authority.
 
 ## Children
 
-Takt is suitable for all ages and does not knowingly collect personal information from anyone, including children under 13 (or the equivalent minimum age in your country). Analytics and crash reports are anonymous and only sent with consent. If you believe a child has provided us with personal information, contact us and we will delete it.
+Takt does not knowingly collect personal information from children under 13.
 
-## Changes to this policy
+## Changes
 
-If this policy changes, the updated version will be posted on this page with a new date. If the change affects what data is collected, Takt will ask for your consent again.
-
-## Contact
-
-Questions or requests about this policy: [zkrptspy.apps@gmail.com](mailto:zkrptspy.apps@gmail.com)
+Changes are published on this page with a new date. If the data collected changes, Takt asks for consent again.
